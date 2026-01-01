@@ -1,0 +1,98 @@
+/* ===== Global ===== */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f1115;
+  color: #eaeaea;
+}
+
+/* ===== App Layout ===== */
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Header ===== */
+header {
+  padding: 10px;
+  background: #161a22;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid #222;
+}
+
+/* ===== Chat ===== */
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Messages ===== */
+.messages {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  background: #0f1115;
+}
+
+/* ===== Message bubbles ===== */
+.message {
+  max-width: 80%;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.message.user {
+  background: #1f6feb;
+  color: white;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background: #1e1e1e;
+  color: #eaeaea;
+  align-self: flex-start;
+}
+
+/* ===== Input area ===== */
+.input {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  background: #161a22;
+  border-top: 1px solid #222;
+}
+
+textarea {
+  flex: 1;
+  resize: none;
+  padding: 10px;
+  background: #0f1115;
+  color: #eaeaea;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+textarea::placeholder {
+  color: #888;
+}
+
+button {
+  background: #238636;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2ea043;
+}

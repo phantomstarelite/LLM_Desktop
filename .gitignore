@@ -1,0 +1,112 @@
+# =========================
+# 🔒 Secrets & Environment
+# =========================
+.env
+.env.*
+*.key
+*.pem
+
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+llm/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# 🗄️ Databases / Local Data
+# =========================
+*.db
+chat.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# 🤖 ML / AI Artifacts
+# =========================
+models/
+vectorstore/
+faiss_index/
+rag/index/
+rag/data/
+.cache/
+.cache/*
+.huggingface/
+torch_cache/
+*.bin
+*.pt
+*.onnx
+*.safetensors
+
+# =========================
+# 🧠 Ollama
+# =========================
+.ollama/
+ollama_logs/
+
+# =========================
+# 🎤 Audio / Media
+# =========================
+*.wav
+*.mp3
+*.ogg
+*.flac
+/tmp/
+tmp/
+
+# =========================
+# 🌐 Node / Frontend
+# =========================
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# 🦀 Tauri / Rust
+# =========================
+src-tauri/target/
+src-tauri/gen/
+src-tauri/.cargo/
+*.rs.bk
+
+# =========================
+# 🖥️ OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# =========================
+# 📦 Build Outputs
+# =========================
+*.AppImage
+*.deb
+*.rpm
+*.exe
+*.msi
+*.dmg
+*.pkg
+
+# =========================
+# 📝 Misc
+# =========================
+coverage/
+reports/

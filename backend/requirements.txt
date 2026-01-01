@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+sqlalchemy
+python-multipart
+
+faster-whisper
+TTS
+soundfile
+numpy
+
+langchain
+faiss-cpu
+pypdf
+sentence-transformers
